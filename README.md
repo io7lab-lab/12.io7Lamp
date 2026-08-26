@@ -1,5 +1,8 @@
+# io7 IoT Lamp
 
-io7 IoT Lamp/Relay example
+IO7F32 (Arduino C++) lamp device: a relay on GPIO15 switched by `lamp` on/off/toggle commands, reporting its state back as an event. Together with `12.io7Switch` it is the first build lab of the Arduino path.
+
+See Chapter 12, Section 12.4.2 of the book.
 
 <img width="616" alt="Screenshot 2025-05-19 at 9 56 30 PM" src="https://github.com/user-attachments/assets/7d2bf511-b6fa-4f24-af6c-76020d94afe6" />
 
